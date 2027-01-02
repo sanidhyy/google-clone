@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@netlify/functions": "^6.1.1",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-loader-spinner": "^8.0.2",
     "react-router": "^7.18.4"
   },
@@ -21,7 +21,7 @@
     "@netlify/vite-plugin": "^3.0.1",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^10.17.0",
