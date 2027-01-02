@@ -12,7 +12,7 @@
   "dependencies": {
     "@netlify/functions": "^6.1.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.3.1",
     "react-loader-spinner": "^8.0.2",
     "react-router": "^7.18.4"
   },
